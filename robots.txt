@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reppingai.github.io/sitemap.xml
